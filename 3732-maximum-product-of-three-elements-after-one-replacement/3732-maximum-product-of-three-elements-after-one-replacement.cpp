@@ -1,17 +1,18 @@
 class Solution {
 public:
     long long maxProduct(vector<int>& nums) {
-        priority_queue<int, vector<int>, greater<int>>pq;
+        long long firstele = INT_MIN, secondele = INT_MIN;
         for(int i=0; i<nums.size(); i++){
-            pq.push(abs(nums[i]));
-            if(pq.size() > 2) pq.pop();
+            if(firstele < abs(nums[i])){
+                secondele = firstele;
+                firstele = abs(nums[i]);
+            }
+            else if(secondele < abs(nums[i])){
+                secondele = abs(nums[i]);
+            }
         }
-        long long ans = 100000;
-        while(pq.size() > 0){
-            ans *= pq.top();
-            pq.pop();
-        }
-        return ans;
+        
+        return 100000*firstele*secondele;
 
     }
 };
