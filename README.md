@@ -140,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/vishalkumar102/leetcode_problem_DSA_solving/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0020-valid-parentheses](https://github.com/vishalkumar102/leetcode_problem_DSA_solving/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/vishalkumar102/leetcode_problem_DSA_solving/tree/master/0022-generate-parentheses) |
 | [0556-next-greater-element-iii](https://github.com/vishalkumar102/leetcode_problem_DSA_solving/tree/master/0556-next-greater-element-iii) |
@@ -166,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/vishalkumar102/leetcode_problem_DSA_solving/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0496-next-greater-element-i](https://github.com/vishalkumar102/leetcode_problem_DSA_solving/tree/master/0496-next-greater-element-i) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/vishalkumar102/leetcode_problem_DSA_solving/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2405-optimal-partition-of-string](https://github.com/vishalkumar102/leetcode_problem_DSA_solving/tree/master/2405-optimal-partition-of-string) |
@@ -323,6 +325,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sliding Window
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/vishalkumar102/leetcode_problem_DSA_solving/tree/master/0003-longest-substring-without-repeating-characters) |
 | [3364-minimum-positive-sum-subarray](https://github.com/vishalkumar102/leetcode_problem_DSA_solving/tree/master/3364-minimum-positive-sum-subarray) |
 ## Longest Common Subsequence
 |  |
