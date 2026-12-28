@@ -163,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2405-optimal-partition-of-string](https://github.com/vishalkumar102/leetcode_problem_DSA_solving/tree/master/2405-optimal-partition-of-string) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/vishalkumar102/leetcode_problem_DSA_solving/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3084-count-substrings-starting-and-ending-with-given-character](https://github.com/vishalkumar102/leetcode_problem_DSA_solving/tree/master/3084-count-substrings-starting-and-ending-with-given-character) |
+| [3210-find-the-encrypted-string](https://github.com/vishalkumar102/leetcode_problem_DSA_solving/tree/master/3210-find-the-encrypted-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/vishalkumar102/leetcode_problem_DSA_solving/tree/master/3498-reverse-degree-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/vishalkumar102/leetcode_problem_DSA_solving/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/vishalkumar102/leetcode_problem_DSA_solving/tree/master/3561-resulting-string-after-adjacent-removals) |
