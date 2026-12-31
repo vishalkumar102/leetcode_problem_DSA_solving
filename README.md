@@ -344,4 +344,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1143-longest-common-subsequence](https://github.com/vishalkumar102/leetcode_problem_DSA_solving/tree/master/1143-longest-common-subsequence) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/vishalkumar102/leetcode_problem_DSA_solving/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
