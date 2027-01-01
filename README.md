@@ -311,6 +311,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/vishalkumar102/leetcode_problem_DSA_solving/tree/master/0278-first-bad-version) |
+| [0374-guess-number-higher-or-lower](https://github.com/vishalkumar102/leetcode_problem_DSA_solving/tree/master/0374-guess-number-higher-or-lower) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/vishalkumar102/leetcode_problem_DSA_solving/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/vishalkumar102/leetcode_problem_DSA_solving/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Bucket Sort
@@ -355,4 +356,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/vishalkumar102/leetcode_problem_DSA_solving/tree/master/0278-first-bad-version) |
+| [0374-guess-number-higher-or-lower](https://github.com/vishalkumar102/leetcode_problem_DSA_solving/tree/master/0374-guess-number-higher-or-lower) |
 <!---LeetCode Topics End-->
